@@ -1,4 +1,4 @@
-# Phylign – alignment to all pre-2019 bacteria (former MOF-Search)
+# Phylign – alignment to all pre-2019 bacteria
 
 <p>
 <a href="https://brinda.eu/mof">
