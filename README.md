@@ -17,7 +17,7 @@ all within only several hours.
 </p><br/>
 
 [![Info](https://img.shields.io/badge/Project-Info-blue)](https://brinda.eu/mof)
-[![Paper DOI](https://img.shields.io/badge/paper-10.1101/2023.04.15.536996-14dc3d.svg)](https://doi.org/10.1101/2023.04.15.536996)
+[![Paper DOI](https://img.shields.io/badge/paper-10.1038%2Fs41592--025--02625--2-14dc3d.svg)](https://www.nature.com/articles/s41592-025-02625-2)
 [![GitHub release](https://img.shields.io/github/release/karel-brinda/phylign.svg)](https://github.com/karel-brinda/phylign/releases/)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.10828248.svg)](https://doi.org/10.5281/zenodo.10828248)
 [![CI Tests](https://github.com/karel-brinda/phylign/actions/workflows/ci.yaml/badge.svg)](https://github.com/karel-brinda/phylign/actions/)
@@ -58,7 +58,7 @@ all within only several hours.
 
 The central idea behind Phylign, enabling alignment locally at such a large
 scale, is [**phylogenetic compression**](https://brinda.eu/mof)
-([paper](https://doi.org/10.1101/2023.04.15.536996)) - a technique based on
+([paper](https://www.nature.com/articles/s41592-025-02625-2)) - a technique based on
 using estimated evolutionary history to guide compression and search of large
 genome collections using existing algorithms and data structures.
 
@@ -75,15 +75,28 @@ prediction.
 
 For more information about phylogenetic compression and the implementation
 details of Phylign, see the [corresponding
-paper](https://www.biorxiv.org/content/10.1101/2023.04.15.536996v2) (including
-its [supplementary
-material](https://www.biorxiv.org/content/biorxiv/early/2023/04/18/2023.04.15.536996/DC1/embed/media-1.pdf)
-and visit the [associated website](https://brinda.eu/mof).
+paper](https://www.nature.com/articles/s41592-025-02625-2) (including its
+supplementary information) and visit the [associated website](https://brinda.eu/mof).
 
 
 ### Citation
 
-> K. Břinda, L. Lima, S. Pignotti, N. Quinones-Olvera, K. Salikhov, R. Chikhi, G. Kucherov, Z. Iqbal, and M. Baym. **[Efficient and Robust Search of Microbial Genomes via Phylogenetic Compression.](https://doi.org/10.1101/2023.04.15.536996)** *bioRxiv* 2023.04.15.536996, 2023. https://doi.org/10.1101/2023.04.15.536996
+> K. Břinda, L. Lima, S. Pignotti, N. Quinones-Olvera, K. Salikhov, R. Chikhi, G. Kucherov, Z. Iqbal, and M. Baym. **[Efficient and robust search of microbial genomes via phylogenetic compression](https://www.nature.com/articles/s41592-025-02625-2).** *Nature Methods* 22, 692–697 (2025). https://doi.org/10.1038/s41592-025-02625-2 ([PDF](https://www.nature.com/articles/s41592-025-02625-2.pdf))
+
+```bibtex
+@article {PhylogeneticCompression,
+   author  = {Karel B{\v r}inda and Leandro Lima and Simone Pignotti
+               and Natalia Quinones-Olvera and Kamil Salikhov and Rayan Chikhi
+               and Gregory Kucherov and Zamin Iqbal and Michael Baym},
+   title   = {Efficient and robust search of microbial genomes via phylogenetic compression},
+   journal = {Nature Methods},
+   volume  = {22},
+   pages   = {692--697},
+   year    = {2025},
+   doi     = {10.1038/s41592-025-02625-2},
+   url     = {https://www.nature.com/articles/s41592-025-02625-2}
+}
+```
 
 
 ## 2. Requirements
